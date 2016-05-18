@@ -1,0 +1,1 @@
+This class library is written for PHP 5.3 (or higher).  It currently supports MySQLi and PDO database connections; connectors for SQL Server and Oracle are in development.
