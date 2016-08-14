@@ -16,7 +16,7 @@ use IMSGlobal\LTI\ToolProvider\DataConnector;
 $db = mysql_connect($db_server, $db_user, $db_password);
 mysql_select_db($db_schema);
  
-$db_connector = DataConnector\DataConnector::getDataConnector($db, 'app1_');
+$db_connector = DataConnector\DataConnector::getDataConnector('app1_', $db);
 ```
 
 ### PHP Data Objects (PDO) interface
