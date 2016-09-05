@@ -1,1 +1,1 @@
-This class library is written for PHP 5.3 (or higher).  It currently supports MySQLi and PDO database connections; connectors for SQL Server and Oracle are in development.
+This class library is written for PHP 5.6 (or higher).  It currently supports MySQL and PDO database connections; connectors for MySQLi, SQL Server, Oracle and PostgreSQL are in development.
