@@ -8,5 +8,5 @@
 * [[Services]]
     * [[Outcomes]]
     * [[Tool settings]]
-    * [[Membership]]
+    * [[Names and Role Provisioning Service]]
 * [[Version history]]
