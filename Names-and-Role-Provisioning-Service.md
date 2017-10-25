@@ -1,6 +1,6 @@
-## Membership service
+## Names and Role Provisioning Service
 
-The Membership service allows a tool provider to obtain a list of users enrolled in a context.  The response is returned as an array of `User` objects.  The context may be obtaine by using its primary key, its context ID or via a resource link ID which is known to belong to that context:
+The Names and Role Provisioning Service allows a tool provider to obtain a list of users enrolled in a context.  The response is returned as an array of `User` objects.  The context may be obtained by using its primary key, its context ID or via a resource link ID which is known to belong to that context:
 
 ```
 $context = ToolProvider\Context::fromRecordId($context_pk);
